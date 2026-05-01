@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Dog API - Galeria</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Dog Explorer</h1>
+        <div class="busca-container">
+            <input type="text" id="campo-busca" placeholder="Ex: beagle, pug, collie">
+            <button onclick="buscarDog()">Ver Foto</button>
+        </div>
+
+        <div id="resultado" class="escondido">
+            <h2 id="dog-raca"></h2>
+            <img id="dog-img" src="" alt="Foto do cachorro" style="width: 100%; border-radius: 10px;">
+        </div>
+        <p id="erro" class="erro escondido"></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

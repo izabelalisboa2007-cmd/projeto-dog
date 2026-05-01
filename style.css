@@ -1,0 +1,92 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #adc9f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    background: rgb(239, 226, 226);
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(106, 113, 110, 0.913);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+h1 { color: #333; margin-bottom: 10px; }
+
+
+.busca-container {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    outline: none;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #ef5350;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover { background-color: #d32f2f; }
+
+
+.cartao {
+    margin-top: 20px;
+    padding: 20px;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    background: #fafafa;
+}
+
+.cartao img {
+    width: 150px;
+    height: 150px;
+    margin: 15px 0;
+}
+
+.info {
+    text-align: left;
+    margin-top: 15px;
+    line-height: 1.6;
+}
+
+.escondido { display: none; }
+
+.erro {
+    color: #d32f2f;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 1rem;
+    }
+    
+    h1 { font-size: 1.5rem; }
+}
